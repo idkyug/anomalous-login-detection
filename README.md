@@ -3,21 +3,24 @@ Anomalous Login Detection
 🌟 About the Project: 
 
 This project, developed for the IntelliHack '25 hackathon, is an AI-powered system designed to detect anomalous login attempts in cloud environments. It utilizes a machine learning model (IsolationForest) to analyze user login data and identify suspicious behavior that deviates from the norm, such as a user logging in from an unusual location or at a strange time.
+
 The system is built on a robust architecture consisting of:
-A backend FastAPI service (api.py) to process data and serve real-time predictions.
-A Streamlit front-end application (app.py) to provide a live feed and interactive dashboard for visualizing anomalies.
-A machine learning pipeline (train.py) for training and deploying the anomaly detection model.
-A local SQLite database (logins.db) for storing login records.
+
+-A backend FastAPI service (api.py) to process data and serve real-time predictions.
+-A Streamlit front-end application (app.py) to provide a live feed and interactive dashboard for visualizing anomalies.
+-A machine learning pipeline (train.py) for training and deploying the anomaly detection model.
+-A local SQLite database (logins.db) for storing login records.
 
 ✨ Features: 
 
-Real-time Anomaly Detection: The system continuously monitors login data and flags anomalous sessions as they occur.
-Interactive Dashboard: A live Streamlit application visualizes login patterns, geographic data, and flagged anomalies.
-Machine Learning Model: A trained IsolationForest model to accurately identify outliers in login data.
-FastAPI Backend: A scalable API to handle data preprocessing and model predictions.
-Database Integration: Utilizes an SQLite database for efficient storage and retrieval of login records.
+-Real-time Anomaly Detection: The system continuously monitors login data and flags anomalous sessions as they occur.
+-Interactive Dashboard: A live Streamlit application visualizes login patterns, geographic data, and flagged anomalies.
+-Machine Learning Model: A trained IsolationForest model to accurately identify outliers in login data.
+-FastAPI Backend: A scalable API to handle data preprocessing and model predictions.
+-Database Integration: Utilizes an SQLite database for efficient storage and retrieval of login records.
 
-🚀 Live Demo
+🚀 Live Demo:
+
 The application is deployed and ready for use. You can access the live demo here:
 https://anomalous-app-detection-hackathon.streamlit.app/
 
@@ -78,9 +81,11 @@ Create a Pull Request.
 IntelliHack '25 for hosting the hackathon.
 The Streamlit and FastAPI teams for their incredible frameworks.
 This project was developed by:
+
 Poojan Javaiya
 Esha Dedakiya
 Rishi Kakkad
 Yug Kalariya
+
 
 
