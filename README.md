@@ -1,4 +1,5 @@
 Anomalous Login Detection
+
 🌟 About the Project
 This project, developed for the IntelliHack '25 hackathon, is an AI-powered system designed to detect anomalous login attempts in cloud environments. It utilizes a machine learning model (IsolationForest) to analyze user login data and identify suspicious behavior that deviates from the norm, such as a user logging in from an unusual location or at a strange time.
 The system is built on a robust architecture consisting of:
@@ -79,3 +80,4 @@ Poojan Javaiya
 Esha Dedakiya
 Rishi Kakkad
 Yug Kalariya
+
