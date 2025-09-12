@@ -1,6 +1,7 @@
 Anomalous Login Detection
 
-🌟 About the Project
+🌟 About the Project: 
+
 This project, developed for the IntelliHack '25 hackathon, is an AI-powered system designed to detect anomalous login attempts in cloud environments. It utilizes a machine learning model (IsolationForest) to analyze user login data and identify suspicious behavior that deviates from the norm, such as a user logging in from an unusual location or at a strange time.
 The system is built on a robust architecture consisting of:
 A backend FastAPI service (api.py) to process data and serve real-time predictions.
@@ -8,7 +9,8 @@ A Streamlit front-end application (app.py) to provide a live feed and interactiv
 A machine learning pipeline (train.py) for training and deploying the anomaly detection model.
 A local SQLite database (logins.db) for storing login records.
 
-✨ Features
+✨ Features: 
+
 Real-time Anomaly Detection: The system continuously monitors login data and flags anomalous sessions as they occur.
 Interactive Dashboard: A live Streamlit application visualizes login patterns, geographic data, and flagged anomalies.
 Machine Learning Model: A trained IsolationForest model to accurately identify outliers in login data.
@@ -80,4 +82,5 @@ Poojan Javaiya
 Esha Dedakiya
 Rishi Kakkad
 Yug Kalariya
+
 
